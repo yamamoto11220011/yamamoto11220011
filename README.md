@@ -1,16 +1,30 @@
-## Hi there 👋
+### Hi there! 👋 I'm Naoya Yamamoto (yamamoto11220011)
 
-<!--
-**yamamoto11220011/yamamoto11220011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I build applications with a strong focus on both the development and the deployment/operation phases. I aim to create projects that aren't just code, but actual working products that users can access and experience.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects (What I build & How you can try it)
+
+#### 1. [Naoya Portfolio Site 20260209](https://github.com/yamamoto11220011/naoya-portfolio-site-20260209)
+* **What**: My personal portfolio website showcasing my projects. Built with a focus on security, hiding Gemini API keys behind a `/api/chat` route.
+* **Features**:
+  - Secure API routing for LLM integration.
+  - Interactive UI/UX.
+  - Deployed and live.
+* **Try it out**: [Live Demo / URL TBD]
+
+*See my pinned repositories below for more detailed project showcases including features and live URLs.*
+
+---
+
+### 🛠 Skills & Tools
+- **Languages**: JavaScript, TypeScript, Python
+- **Frontend**: React, Next.js, HTML/CSS
+- **Backend**: Node.js, Express, Python
+- **Cloud & Deployment**: Vercel, Firebase, Google Cloud, Docker
+- **Other**: Git, GitHub Actions
+
+### 📫 How to reach me
+- **Twitter / X**: [@yamamoto11220011](https://twitter.com/yamamoto11220011) (Update with your actual link)
+- **LinkedIn**: [Naoya Yamamoto](https://linkedin.com/in/...) (Update with your actual link)
